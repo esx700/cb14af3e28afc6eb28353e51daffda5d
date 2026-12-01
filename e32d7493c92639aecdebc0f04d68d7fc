@@ -1,8 +1,10 @@
 {
   "appId": 181,
   "domains": [
-    "https://d1x2lvttinxnrj.cloudfront.net"
+    "https://d1x2lvttinxnrj.cloudfront.net",
+    "dehewunz4k3zc.cloudfront.net",
+    "d1tqd8ppvb4ro.cloudfront.net"
   ],
   "healthPath": "/api/v1/health",
-  "updatedAt": "2026-12-01T11:31:14Z"
+  "updatedAt": "2026-12-01T11:51:27Z"
 }
